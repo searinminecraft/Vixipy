@@ -5,6 +5,7 @@ on:
       - main
     paths:
       - "vixipy/**"
+      - "requirements.txt"
   push:
     tags:
       - "v*"

@@ -1,4 +1,4 @@
-quart
+quart==0.20.0
 quart-babel
 quart-rate-limiter
 aiohttp
