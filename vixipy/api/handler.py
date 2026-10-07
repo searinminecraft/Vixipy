@@ -26,6 +26,10 @@ class PixivError(Exception):
         super().__init__(f"{code=}, {message=!r}, {path=!r}")
 
 
+class CloudflareError(Exception):
+    pass
+
+
 async def pixiv_request(
     endpoint: str,
     method: str = "get",
@@ -193,6 +197,14 @@ async def pixiv_request(
 
     if req_time >= 500:
         log.warning("[%s] Connection took %dms", endpoint, req_time)
+
+    if "cf-mitigated" in r.headers.keys() and r.status == 403:
+        r.close()
+        raise CloudflareError(
+            "Request was blocked by Cloudflare (cf-mitigated header detected with value {!r})".format(
+                r.headers["cf-mitigated"]
+            )
+        )
 
     try:
         res = await r.json()
