@@ -198,13 +198,10 @@ async def pixiv_request(
     if req_time >= 500:
         log.warning("[%s] Connection took %dms", endpoint, req_time)
 
-    if "cf-mitigated" in r.headers.keys() and r.status == 403:
-        r.close()
-        raise CloudflareError(
-            "Request was blocked by Cloudflare (cf-mitigated header detected with value {!r})".format(
-                r.headers["cf-mitigated"]
-            )
-        )
+    if r.status == 403:
+        res = await r.text()
+        if 'block_waf:{title:"Access blocked",description:"You can\'t access {{service}} from your current environment."}' in res or "cf-mitigated" in r.headers.keys():
+            raise CloudflareError("Request was blocked by Cloudflare")
 
     try:
         res = await r.json()

@@ -62,6 +62,9 @@ async def perform_proxy(
         url, headers=headers, params=params
     )
 
+    del headers
+    del params
+
     if r.status == 416:
         if content_range := r.headers.get("content-range"):
             response_headers["Content-Range"] = content_range
