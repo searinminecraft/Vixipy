@@ -1,8 +1,23 @@
 # Installing Vixipy
 Installing it is pretty straight forward. These should work on most platforms.
 
+## Package method
+1. Install git and python
+2. Create a virtual environment
+```
+python3 -m venv venv
+source venv/bin/activate
+```
+3. Install the Vixipy package
+```
+pip install git+https://codeberg.org/vixipy/Vixipy
+```
+4. You can now run Vixipy
+```
+vixipy
+```
 
-## Regular method
+## Manual method
 1. Install Python from your distribution or from python.org. At least version 3.10 is required. For PyPy, see [here](#pypy-support)
 2. Clone the repository:
 ```sh
