@@ -1,0 +1,43 @@
+[build-system]
+requires = ["setuptools >= 77.0.3"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "vixipy"
+requires-python = ">=3.10"
+version = "3.5.1"
+authors = [
+	{ name="Vyxie", email="kitakita@disroot.org" }
+]
+description = "An alternative pixiv frontend"
+readme = "README.md"
+classifiers = [
+    "Programming Language :: Python :: 3",
+    "Programming Language :: Python :: 3.10",
+    "Programming Language :: Python :: 3.11",
+    "Programming Language :: Python :: 3.12",
+    "Programming Language :: Python :: 3.13",
+    "Programming Language :: Python :: 3.14",
+]
+license = "AGPL-3.0-or-later"
+license-files = ["LICENSE"]
+dependencies = [
+    "quart==0.20.0",
+    "quart-babel",
+    "quart-rate-limiter",
+    "aiohttp",
+    "aiomcache",
+    "materialyoucolor",
+    "pillow",
+    "beautifulsoup4",
+    "quart-compress",
+    "jinja2_fragments",
+    "aiohttp_socks"
+]
+
+[project.scripts]
+vixipy = "vixipy.cli:main"
+
+[project.urls]
+Homepage = "https://codeberg.org/vixipy/Vixipy/issues"
+Issues = "https://codeberg.org/vixipy/Vixipy/issues"
