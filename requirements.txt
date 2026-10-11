@@ -8,3 +8,4 @@ pillow
 beautifulsoup4
 quart-compress
 jinja2_fragments
+aiohttp_socks

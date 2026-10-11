@@ -6,3 +6,5 @@ pyxiv.running
 compose.yaml
 instance
 memray*
+dist/
+*.egg-info
