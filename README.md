@@ -1,6 +1,6 @@
 <div align="center">
 
-<img width="192" height="192" src="./vixipy/static/logo.png">
+<img width="192" height="192" src="https://codeberg.org/vixipy/Vixipy/media/branch/main/vixipy/static/logo.png">
 
 # Vixipy
 
@@ -22,7 +22,7 @@ See the [instance list](https://maid.zone/vixipy/instances.html)
 ## Installation
 
 Installing Vixipy is as easy as following these simple
-[instructions](./doc/INSTALL.md).
+[instructions](https://codeberg.org/vixipy/Vixipy/src/branch/main/doc/INSTALL.md).
 
 ## Compatibility
 
@@ -38,6 +38,14 @@ Vixipy has been confirmed to run on the following operating systems:
 Others not listed above *might* be supported, as long as your
 operating system has decent support for Python 3.10 and above
 and has a working compiler.
+
+## Support Lifecycle
+
+Vixipy follows the Python support lifecycle. If a Python version goes
+end-of-life, it does not mean that Vixipy will immediately drop
+support for it. It may still work for that Python version, but there
+would be the time where it eventually stops working. In that case,
+Vixipy will no longer support that particular Python version.
 
 ## Translate Vixipy
 

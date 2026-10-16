@@ -39,5 +39,5 @@ dependencies = [
 vixipy = "vixipy.cli:main"
 
 [project.urls]
-Homepage = "https://codeberg.org/vixipy/Vixipy/issues"
+Homepage = "https://codeberg.org/vixipy/Vixipy"
 Issues = "https://codeberg.org/vixipy/Vixipy/issues"

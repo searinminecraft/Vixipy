@@ -1,18 +1,26 @@
 # Installing Vixipy
 Installing it is pretty straight forward. These should work on most platforms.
 
-## Package method
-1. Install git and python
-2. Create a virtual environment
+> Jump to:
+>
+> [Global install](#install-globally)
+> [Manual install](#manual-method)
+> [Docker](#docker)
+
+## Install globally
+1. Install [Python](https://www.python.org) and [pipx](https://pipx.pypa.io/stable/how-to/install-pipx.html)
+
+2. Install the Vixipy package from [PyPI](https://pypi.org/project/vixipy/)
+
 ```
-python3 -m venv venv
-source venv/bin/activate
+pipx install vixipy
 ```
-3. Install the Vixipy package
+... or install the staging, git version
 ```
-pip install git+https://codeberg.org/vixipy/Vixipy
+pipx install git+https://codeberg.org/vixipy/Vixipy
 ```
-4. You can now run Vixipy
+
+3. You can now run Vixipy
 ```
 vixipy
 ```
