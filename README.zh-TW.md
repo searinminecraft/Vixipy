@@ -1,15 +1,57 @@
 <div align="center">
 
+<img width="192" height="192" src="https://codeberg.org/vixipy/Vixipy/media/branch/main/vixipy/static/logo.png">
+
 # Vixipy
+
+![Gitea
+Stars](https://img.shields.io/gitea/stars/vixipy/Vixipy?gitea_url=https%3A%2F%2Fcodeberg.org&style=for-the-badge&logo=codeberg)
+![GitHub Repo
+stars](https://img.shields.io/github/stars/searinminecraft/Vixipy?style=for-the-badge&logo=github)
+![Gitea Last
+Commit](https://img.shields.io/gitea/last-commit/vixipy/Vixipy?gitea_url=https%3A%2F%2Fcodeberg.org&style=for-the-badge)
+![GitHub
+License](https://img.shields.io/github/license/searinminecraft/Vixipy?style=for-the-badge)
 
 </div>
 
-Vixipy [vick-see-pie] 是一個自由開源的 pixiv 前端。它讓您能夠使用 pixiv 並欣賞作品，無需擔心窺探的目光。
+Vixipy [vick-see-pie] is a free, open source, and cross-platform pixiv client
+for the web. It allows you to use pixiv and enjoy works without worrying about
+prying eyes.
+
+## Use Vixipy
+
+See the [instance list](https://maid.zone/vixipy/instances.html)
 
 ## 安裝指南
-安裝 Vixipy 只須遵循這些簡單的[說明](./doc/INSTALL.md)
+
+Installing Vixipy is as easy as following these simple
+[instructions](https://codeberg.org/vixipy/Vixipy/src/branch/main/doc/INSTALL.md).
+
+## Compatibility
+
+Vixipy has been confirmed to run on the following operating systems:
+
+* Windows
+* Linux
+* FreeBSD
+* Haiku
+* Debian GNU/Hurd
+* Android
+
+Others not listed above *might* be supported, as long as your operating system
+has decent support for Python 3.10 and above and has a working compiler.
+
+## Support Lifecycle
+
+Vixipy follows the Python support lifecycle. If a Python version goes
+end-of-life, it does not mean that Vixipy will immediately drop support for it.
+It may still work for that Python version, but there would be the time where it
+eventually stops working. In that case, Vixipy will no longer support that
+particular Python version.
 
 ## 翻譯 Vixipy
+
 <a href="https://translate.codeberg.org/engage/vixipy/">
 <img src="https://translate.codeberg.org/widget/vixipy/user-interface/multi-auto.svg" alt="Translation status" />
 </a>
@@ -19,17 +61,26 @@ Vixipy [vick-see-pie] 是一個自由開源的 pixiv 前端。它讓您能夠使
 我還要特別感謝那些幫助翻譯 Vixipy 的貢獻者。你們真是太棒了。
 
 ## 許可證
+
 Copyright © 2024-2026 Vyxie and contributors
 
 Vixipy 是自由軟體。您可以根據 GNU Affero 通用公共許可證第 3 版條款修改和重製程式碼。
 
-程式使用的第三方資料庫位於「關於」頁面。您可前往對應原始碼來源檢視其版權宣告與許可證資訊。
+Third-party notices and licenses for various dependencies used are shown on the
+"Licenses" page of the program. See [this page](https://vx.maid.zone/license)
+for more information.
 
 ## Mirrors
+
 * [Codeberg (primary)](https://codeberg.org/vixipy/Vixipy)
 * [GitHub](https://github.com/searinminecraft/vixipy)
 * [git.gay](https://git.gay/vixipy/vixipy)
 
 ## Disclaimer
-pixiv is a trademark of pixiv Inc. Vixipy is not affiliated, created, nor
-developed by the company in anyway.
+
+Vixipy is unofficial software and is not affiliated with pixiv. This program
+does not come with any warranty, and your use of this program is at your own
+risk.
+
+pixiv is a trademark of pixiv Inc.
+

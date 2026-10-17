@@ -8,17 +8,18 @@ msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-09-04 14:17+0800\n"
-"PO-Revision-Date: 2026-03-26 09:57+0000\n"
-"Last-Translator: Adagio <adagio@noreply.codeberg.org>\n"
+"PO-Revision-Date: 2026-10-17 07:47+0000\n"
+"Last-Translator: vlnst <vlnst@noreply.codeberg.org>\n"
 "Language: ru\n"
-"Language-Team: Russian <https://translate.codeberg.org/projects/vixipy"
-"/user-interface/ru/>\n"
+"Language-Team: Russian <https://translate.codeberg.org/projects/vixipy/user-"
+"interface/ru/>\n"
 "Plural-Forms: nplurals=3; plural=n%10==1 && n%100!=11 ? 0 : n%10>=2 && "
 "n%10<=4 && (n%100<10 || n%100>=20) ? 1 : 2;\n"
 "MIME-Version: 1.0\n"
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.17.0\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: vixipy/session.py:77
 msgid "Session not valid. Please sign in."
@@ -31,12 +32,12 @@ msgstr "Недействительный токен"
 #: vixipy/templates/artworks.html.j2:2 vixipy/templates/artworks.html.j2:5
 #, python-format
 msgid "%(work_name)s by %(author)s"
-msgstr "%(work_name)sот автора%(author)s"
+msgstr "%(work_name)s от автора %(author)s"
 
 #: vixipy/templates/artworks.html.j2:75
 #, python-format
 msgid "Page %(page)d of %(total)d"
-msgstr "Страница%(page)dиз%(total)d"
+msgstr "Страница %(page)d из %(total)d"
 
 #: vixipy/templates/artworks.html.j2:84
 #: vixipy/templates/index_logged_out.html.j2:17
@@ -61,7 +62,7 @@ msgstr "Требуется вход"
 #: vixipy/templates/artworks.html.j2:155
 #, python-format
 msgid "Sensitivity Level: %(sl)d"
-msgstr ""
+msgstr "Уровень чувствительности: %(sl)d"
 
 #: vixipy/templates/artworks.html.j2:161
 #: vixipy/templates/rankings/calendar.html.j2:26
@@ -134,7 +135,7 @@ msgstr "Здесь пока нет комментариев"
 #: vixipy/templates/replies.html.j2:23
 #, python-format
 msgid "Page %(page)d"
-msgstr "Страница%(page)d"
+msgstr "Страница %(page)d"
 
 #: vixipy/templates/content_warning.html.j2:2
 msgid "Content Warning"
@@ -145,13 +146,12 @@ msgid "Warning: Sensitive Content Ahead!"
 msgstr "Предупреждение: чувствительный контент!"
 
 #: vixipy/templates/content_warning.html.j2:9
-#, fuzzy
 msgid ""
 "This page contains content not suitable for some people. Do you want to "
 "view it anyway?"
 msgstr ""
-"Содержимое этой страницы может быть неприемлемым для некоторых людей. Всё"
-" равно отобразить?"
+"Эта страница содержит контент, который может быть неприемлем для некоторых "
+"людей. Всё равно показать?"
 
 #: vixipy/templates/content_warning.html.j2:11
 #: vixipy/templates/http_error.html.j2:9
@@ -299,7 +299,7 @@ msgstr "Вернуться на главную"
 #: vixipy/templates/illust_series.html.j2:2
 #, python-format
 msgid "\"%(title)s\" Series by %(user)s"
-msgstr "Серия \"%(title)s\" от автора%(user)s"
+msgstr "Серия \"%(title)s\" от автора %(user)s"
 
 #: vixipy/templates/illust_series.html.j2:13
 msgid "Cover"
@@ -308,16 +308,16 @@ msgstr "Обложка"
 #: vixipy/templates/illust_series.html.j2:23
 #, python-format
 msgid "Illust series by <a href='%(link)s'>%(author)s</a>"
-msgstr ""
+msgstr "Серия иллюстраций от <a href='%(link)s'>%(author)s</a>"
 
 #: vixipy/templates/illust_series.html.j2:29
 #: vixipy/templates/search/index.html.j2:24
 #, python-format
 msgid "%(num)d work"
 msgid_plural "%(num)d works"
-msgstr[0] "%(num)dработа"
-msgstr[1] "%(num)dработы"
-msgstr[2] "%(num)dработ"
+msgstr[0] "%(num)d работа"
+msgstr[1] "%(num)d работы"
+msgstr[2] "%(num)d работ"
 
 #: vixipy/templates/illust_series.html.j2:34
 msgid "Read from beginning"
@@ -354,7 +354,7 @@ msgstr "Популярные теги"
 
 #: vixipy/templates/index.html.j2:56
 msgid "pixiv creative media"
-msgstr ""
+msgstr "Креативное медиа pixiv"
 
 #: vixipy/templates/index.html.j2:57
 msgid "Newest articles on pixivision"
@@ -366,8 +366,8 @@ msgid ""
 "Recommended illustrations tagged <a href='%(link)s' "
 "title='%(title)s'>#%(tag)s</a>"
 msgstr ""
-"Рекомендуемые иллюстрации под тегом<a href='%(link)s' "
-"title='%(title)s'>#%(tag)s</a>"
+"Рекомендуемые иллюстрации под тегом <a href='%(link)s' title='%(title)s'>#%"
+"(tag)s</a>"
 
 #: vixipy/templates/index.html.j2:101
 #: vixipy/templates/users/dashboard.html.j2:101
@@ -408,7 +408,7 @@ msgstr "Вы переходите из Vixipy на другой сайт."
 #: vixipy/templates/leave.html.j2:5
 #, python-format
 msgid "Continuing will direct you to %(url)s"
-msgstr "Вы будете перенаправлены по ссылке%(url)s"
+msgstr "Вы будете перенаправлены по ссылке %(url)s"
 
 #: vixipy/templates/leave.html.j2:8
 msgid "Continue to site"
@@ -431,7 +431,7 @@ msgid ""
 "<code>PHPSESSID</code> cookie, which can be found by opening your "
 "browser's developer tools:"
 msgstr ""
-"Для входа в аккаунт pixiv понадобится файл cookie<code>PHPSESSID</code>. "
+"Для входа в аккаунт pixiv понадобится файл cookie <code>PHPSESSID</code>. "
 "Откройте инструменты разработчика в вашем браузере:"
 
 #: vixipy/templates/login.html.j2:33
@@ -442,8 +442,8 @@ msgstr "Для браузеров на основе Firefox:"
 #, python-format
 msgid "Go to <a href='%(pixiv)s'>pixiv</a> and login/register if not already."
 msgstr ""
-"Перейдите на<a href='%(pixiv)s'>pixiv</a>и войдите/зарегистрируйтесь, "
-"если ещё не сделали этого."
+"Перейдите на <a href='%(pixiv)s'>pixiv</a> и войдите/зарегистрируйтесь, если "
+"ещё не сделали этого."
 
 #: vixipy/templates/login.html.j2:36 vixipy/templates/login.html.j2:43
 msgid "Press CTRL+SHIFT+I to open the developer tools"
@@ -456,7 +456,7 @@ msgstr "Откройте вкладку \"Хранилище\", далее Cooki
 #: vixipy/templates/login.html.j2:38 vixipy/templates/login.html.j2:45
 msgid "Find the cookie named <code>PHPSESSID</code> and copy the contents."
 msgstr ""
-"Найдите файл cookie под названием<code>PHPSESSID</code>и скопируйте "
+"Найдите файл cookie под названием <code>PHPSESSID</code> и скопируйте "
 "содержимое."
 
 #: vixipy/templates/login.html.j2:40
@@ -597,7 +597,7 @@ msgstr "Нет ответов"
 #: vixipy/templates/collection/collection.html.j2:2
 #, python-format
 msgid "%(title)s | Collection by %(author)s"
-msgstr "%(title)s | Коллекция от автора%(author)s"
+msgstr "%(title)s | Коллекция от автора %(author)s"
 
 #: vixipy/templates/collection/index.html.j2:2
 #: vixipy/templates/users/dashboard.html.j2:136
@@ -647,7 +647,7 @@ msgstr "Удалённый профиль"
 
 #: vixipy/templates/components/comment.html.j2:16
 msgid "Stamp"
-msgstr ""
+msgstr "Стикер"
 
 #: vixipy/templates/components/comment.html.j2:23
 msgid "View replies"
@@ -676,9 +676,8 @@ msgid "Series"
 msgstr "Серия"
 
 #: vixipy/templates/components/novel-entry.html.j2:19
-#, fuzzy
 msgid "Oneshot"
-msgstr "Ваншот"
+msgstr "Отдельное произведение"
 
 #: vixipy/templates/components/novel-entry.html.j2:22
 msgid "Romance"
@@ -753,23 +752,23 @@ msgstr "Другое"
 #, python-format
 msgid "%(num)d word"
 msgid_plural "%(num)d words"
-msgstr[0] "%(num)dслово"
-msgstr[1] "%(num)dслова"
-msgstr[2] "%(num)dслов"
+msgstr[0] "%(num)d слово"
+msgstr[1] "%(num)d слова"
+msgstr[2] "%(num)d слов"
 
 #: vixipy/templates/components/novel-entry.html.j2:76
 #: vixipy/templates/novels/series.html.j2:34
 #, python-format
 msgid "%(num)d character"
 msgid_plural "%(num)d characters"
-msgstr[0] "%(num)dсимвол"
-msgstr[1] "%(num)dсимвола"
-msgstr[2] "%(num)dсимволов"
+msgstr[0] "%(num)d символ"
+msgstr[1] "%(num)d символа"
+msgstr[2] "%(num)d символов"
 
 #: vixipy/templates/components/paginator.html.j2:6
 #, python-format
 msgid "Page %(current)d of %(last)d"
-msgstr "Страница%(current)dиз%(last)d"
+msgstr "Страница %(current)d из %(last)d"
 
 #: vixipy/templates/components/user-entry.html.j2:20
 #: vixipy/templates/users/base.html.j2:67
@@ -796,7 +795,7 @@ msgstr "Перезагрузить"
 #: vixipy/templates/discovery/index.html.j2:9
 #: vixipy/templates/users/dashboard.html.j2:80
 msgid "Discovery"
-msgstr ""
+msgstr "Обзор"
 
 #: vixipy/templates/discovery/index.html.j2:15
 msgid "Recommended illustrations"
@@ -807,14 +806,12 @@ msgid "Recommended users"
 msgstr "Рекомендуемые пользователи"
 
 #: vixipy/templates/follow/base.html.j2:10
-#, fuzzy
 msgid "Users you are following"
-msgstr "Работы от пользователей, на которых вы подписаны"
+msgstr "Ваши подписки"
 
 #: vixipy/templates/follow/base.html.j2:11
-#, fuzzy
 msgid "Works on Watchlist"
-msgstr "В список для просмотра"
+msgstr "Работы в списке для просмотра"
 
 #: vixipy/templates/follow/base.html.j2:12
 #: vixipy/templates/users/follow/base.html.j2:41
@@ -823,7 +820,6 @@ msgstr "Мой pixiv"
 
 #: vixipy/templates/follow/users/illust.html.j2:3
 #: vixipy/templates/follow/users/novel.html.j2:3
-#, fuzzy
 msgid "Works by users you're following"
 msgstr "Работы от пользователей, на которых вы подписаны"
 
@@ -869,10 +865,10 @@ msgid ""
 " rights and for license compliance, copies of the copyright and license "
 "notices for the various libraries and software are provided in this page."
 msgstr ""
-"Vixipy существует благодаря бесплатным ПО и библиотекам. Для гарантии "
-"ваших прав и соответствия лицензионным требованиям на этой странице "
-"предоставлены копии уведомлений об авторских правах и лицензиях для "
-"различных библиотек и ПО."
+"Vixipy существует благодаря свободным программам и библиотекам. Для защиты "
+"ваших прав и соблюдения лицензий на этой странице приведены копии "
+"уведомлений об авторских правах и лицензиях используемых библиотек и "
+"программ."
 
 #: vixipy/templates/newest/index.html.j2:6
 msgid "Newest illustrations by all users"
@@ -956,17 +952,17 @@ msgid "No description"
 msgstr "Нет описания"
 
 #: vixipy/templates/novels/series.html.j2:32
-#, fuzzy, python-format
+#, python-format
 msgid "%(num)d episode"
 msgid_plural "%(num)d episodes"
-msgstr[0] ""
-msgstr[1] ""
-msgstr[2] ""
+msgstr[0] "%(num)d эпизод"
+msgstr[1] "%(num)d эпизода"
+msgstr[2] "%(num)d эпизодов"
 
 #: vixipy/templates/novels/series.html.j2:33
 #, python-format
 msgid "Updated on %(date)s"
-msgstr "Обновлено%(date)s"
+msgstr "Обновлено %(date)s"
 
 #: vixipy/templates/pixivision/category.html.j2:5
 #: vixipy/templates/pixivision/index.html.j2:2
@@ -978,7 +974,7 @@ msgstr "pixivision"
 #: vixipy/templates/pixivision/category.html.j2:9
 #, python-format
 msgid "Articles in category \"%(c)s\""
-msgstr "Статьи в категории\"%(c)s\""
+msgstr "Статьи в категории \"%(c)s\""
 
 #: vixipy/templates/pixivision/category_name.html.j2:12
 #: vixipy/templates/pixivision/index.html.j2:60
@@ -997,14 +993,13 @@ msgstr "Товары"
 
 #: vixipy/templates/pixivision/category_name.html.j2:18
 #: vixipy/templates/pixivision/index.html.j2:90
-#, fuzzy
 msgid "Tutorials"
-msgstr "Обучение"
+msgstr "Уроки"
 
 #: vixipy/templates/pixivision/category_name.html.j2:20
 #: vixipy/templates/pixivision/index.html.j2:100
 msgid "Behind the Art"
-msgstr ""
+msgstr "За кадром"
 
 #: vixipy/templates/pixivision/category_name.html.j2:22
 msgid "Materials"
@@ -1012,19 +1007,18 @@ msgstr "Материалы"
 
 #: vixipy/templates/pixivision/category_name.html.j2:24
 #: vixipy/templates/pixivision/index.html.j2:120
-#, fuzzy
 msgid "References"
 msgstr "Референсы"
 
 #: vixipy/templates/pixivision/category_name.html.j2:26
 #: vixipy/templates/pixivision/index.html.j2:130
 msgid "Other Guides"
-msgstr ""
+msgstr "Другие руководства"
 
 #: vixipy/templates/pixivision/category_name.html.j2:28
 #: vixipy/templates/pixivision/index.html.j2:140
 msgid "Featured"
-msgstr ""
+msgstr "Избранное"
 
 #: vixipy/templates/pixivision/category_name.html.j2:30
 #: vixipy/templates/pixivision/index.html.j2:153
@@ -1034,7 +1028,7 @@ msgstr "Интервью"
 #: vixipy/templates/pixivision/category_name.html.j2:32
 #: vixipy/templates/pixivision/index.html.j2:163
 msgid "Columns"
-msgstr ""
+msgstr "Колонки"
 
 #: vixipy/templates/pixivision/category_name.html.j2:34
 #: vixipy/templates/pixivision/index.html.j2:176
@@ -1044,12 +1038,12 @@ msgstr "Новости"
 #: vixipy/templates/pixivision/category_name.html.j2:36
 #: vixipy/templates/pixivision/index.html.j2:186
 msgid "Deskwatch"
-msgstr ""
+msgstr "Deskwatch"
 
 #: vixipy/templates/pixivision/category_name.html.j2:38
 #: vixipy/templates/pixivision/index.html.j2:196
 msgid "We Tried It!"
-msgstr ""
+msgstr "Мы попробовали!"
 
 #: vixipy/templates/pixivision/index.html.j2:16
 #: vixipy/templates/pixivision/search.html.j2:16
@@ -1062,7 +1056,7 @@ msgstr "Текстуры"
 
 #: vixipy/templates/pixivision/index.html.j2:209
 msgid "Spotlight"
-msgstr ""
+msgstr "В центре внимания"
 
 #: vixipy/templates/pixivision/search.html.j2:3
 #: vixipy/templates/pixivision/search.html.j2:20
@@ -1077,7 +1071,7 @@ msgstr "Список статей с тегом"
 
 #: vixipy/templates/pixivision/components/movie.html.j2:4
 msgid "To protect your privacy, this embedded video has been blocked."
-msgstr ""
+msgstr "Для защиты вашей приватности встроенное видео заблокировано."
 
 #: vixipy/templates/pixivision/components/movie.html.j2:5
 msgid "Click here to watch the video"
@@ -1090,7 +1084,7 @@ msgstr "Автор:%(author)s"
 
 #: vixipy/templates/pixivision/components/table_of_contents.html.j2:3
 msgid "Index"
-msgstr ""
+msgstr "Содержание"
 
 #: vixipy/templates/rankings/calendar.html.j2:2
 #: vixipy/templates/rankings/calendar.html.j2:6
@@ -1132,7 +1126,7 @@ msgstr "За месяц"
 #: vixipy/templates/rankings/calendar.html.j2:20
 #: vixipy/templates/rankings/main.html.j2:20
 msgid "Rookie"
-msgstr ""
+msgstr "Новые авторы"
 
 #: vixipy/templates/rankings/calendar.html.j2:22
 #: vixipy/templates/rankings/main.html.j2:22
@@ -1183,7 +1177,7 @@ msgstr "Применить"
 #: vixipy/templates/rankings/calendar.html.j2:74
 #, python-format
 msgid "Day %(day)s"
-msgstr "День%(day)s"
+msgstr "День %(day)s"
 
 #: vixipy/templates/rankings/main.html.j2:2
 #: vixipy/templates/users/dashboard.html.j2:111
@@ -1191,9 +1185,8 @@ msgid "Rankings"
 msgstr "Рейтинг"
 
 #: vixipy/templates/rankings/main.html.j2:41
-#, fuzzy
 msgid "Content"
-msgstr "Комментарии"
+msgstr "Тип работ"
 
 #: vixipy/templates/search/dashboard.html.j2:12
 msgid "Search works..."
@@ -1266,7 +1259,7 @@ msgstr "Ключевые слова"
 
 #: vixipy/templates/search/components/tag-search-filter.html.j2:29
 msgid "Target"
-msgstr ""
+msgstr "Искать в"
 
 #: vixipy/templates/search/components/tag-search-filter.html.j2:31
 msgid "Tags (perfect match)"
@@ -1286,7 +1279,7 @@ msgstr "Фильтры"
 
 #: vixipy/templates/search/components/tag-search-filter.html.j2:41
 msgid "Safe"
-msgstr ""
+msgstr "Без R-18"
 
 #: vixipy/templates/search/components/tag-search-filter.html.j2:45
 msgid "Width"
@@ -1447,6 +1440,9 @@ msgid ""
 "logs) or public use, you can self-host your own instance, fully within "
 "your control."
 msgstr ""
+"Если вы хотите свой сервер для личного (например, если вас беспокоят логи) "
+"или публичного использования, вы можете развернуть собственный экземпляр, "
+"полностью под вашим контролем."
 
 #: vixipy/templates/settings/about.html.j2:23
 msgid ""
@@ -1455,6 +1451,10 @@ msgid ""
 " as it can run Python 3.11 and above, and can compile Vixipy's native "
 "dependencies."
 msgstr ""
+"Vixipy может работать практически на любой платформе и операционной системе "
+"(Windows, Linux, FreeBSD, Haiku, Android и многих других), если на ней "
+"запускается Python 3.11 или новее и можно собрать нативные зависимости "
+"Vixipy."
 
 #: vixipy/templates/settings/about.html.j2:25
 #: vixipy/templates/settings/acknowledgements.html.j2:2
@@ -1477,10 +1477,12 @@ msgid ""
 "To manage your account information and security settings, go to the "
 "official Account Portal"
 msgstr ""
+"Чтобы управлять данными аккаунта и настройками безопасности, перейдите на "
+"официальный портал аккаунта"
 
 #: vixipy/templates/settings/account.html.j2:11
 msgid "Go to Account Portal"
-msgstr ""
+msgstr "Перейти на портал аккаунта"
 
 #: vixipy/templates/settings/account.html.j2:21
 #, python-format
@@ -1488,6 +1490,8 @@ msgid ""
 "You change your nickname and customize your profile in the <a "
 "href='%(link)s'>Profile editor</a>."
 msgstr ""
+"Изменить псевдоним и настроить профиль можно в <a href='%(link)s'>редакторе "
+"профиля</a>."
 
 #: vixipy/templates/settings/account.html.j2:25
 msgid "Account Token"
@@ -1497,13 +1501,16 @@ msgstr "Токен аккаунта"
 #: vixipy/templates/settings/account.html.j2:42
 #: vixipy/templates/settings/account.html.j2:64
 msgid "Click to reveal"
-msgstr ""
+msgstr "Нажмите, чтобы показать"
 
 #: vixipy/templates/settings/account.html.j2:34
 msgid ""
 "This is the token used to sign into your pixiv account. You may use this "
 "if you forget your token or want to move instances or pixiv frontends."
 msgstr ""
+"Это токен, с помощью которого выполнен вход в ваш аккаунт pixiv. Он "
+"пригодится, если вы забудете токен или захотите перейти на другой сервер или "
+"другой фронтенд pixiv."
 
 #: vixipy/templates/settings/account.html.j2:38
 msgid "Email"
@@ -1516,93 +1523,98 @@ msgid ""
 "vanity link to your account. Example: pixiv.me/%(handle)s (or %(example)s"
 " for Vixipy). "
 msgstr ""
+"pixiv ID — это «имя аккаунта», которое служит короткой красивой ссылкой на "
+"ваш аккаунт. Пример: pixiv.me/%(handle)s (или %(example)s для Vixipy). "
 
 #: vixipy/templates/settings/account.html.j2:58
 msgid "Technical information"
-msgstr ""
+msgstr "Техническая информация"
 
 #: vixipy/templates/settings/account.html.j2:60
 msgid "CSRF Token"
-msgstr ""
+msgstr "CSRF-токен"
 
 #: vixipy/templates/settings/account.html.j2:72
 msgid "pixiv A/B test IDs"
-msgstr ""
+msgstr "ID A/B-тестов pixiv"
 
 #: vixipy/templates/settings/account.html.j2:85
 msgid "You're not logged in"
-msgstr ""
+msgstr "Вы не вошли в аккаунт"
 
 #: vixipy/templates/settings/account.html.j2:86
 msgid ""
 "Sign in to your pixiv account to experience Vixipy to it's full "
 "potential. Don't worry, we won't steal your session tokens!"
 msgstr ""
+"Войдите в аккаунт pixiv, чтобы пользоваться всеми возможностями Vixipy. Не "
+"волнуйтесь, мы не украдём ваши токены сессии!"
 
 #: vixipy/templates/settings/acknowledgements.html.j2:7
 msgid "These projects and libraries help shape Vixipy:"
-msgstr ""
+msgstr "Эти проекты и библиотеки помогают создавать Vixipy:"
 
 #: vixipy/templates/settings/acknowledgements.html.j2:9
 #, python-format
 msgid "This section has been moved to the <a href='%(link)s'>Licenses page</a>."
-msgstr ""
+msgstr "Этот раздел перенесён на <a href='%(link)s'>страницу лицензий</a>."
 
 #: vixipy/templates/settings/acknowledgements.html.j2:11
 msgid "Translations"
-msgstr ""
+msgstr "Переводы"
 
 #: vixipy/templates/settings/acknowledgements.html.j2:12
 msgid "These lovely people helped translate Vixipy (thank you so much &lt;3):"
 msgstr ""
+"Эти замечательные люди помогли перевести Vixipy (огромное спасибо &lt;3):"
 
 #: vixipy/templates/settings/display.html.j2:2
 #: vixipy/templates/settings/display.html.j2:5
 #: vixipy/templates/settings/index.html.j2:17
 msgid "Display settings"
-msgstr ""
+msgstr "Настройки отображения"
 
 #: vixipy/templates/settings/display.html.j2:8
 msgid "Work content"
-msgstr ""
+msgstr "Содержимое работ"
 
 #: vixipy/templates/settings/display.html.j2:22
 msgid "Show AI-generated work"
-msgstr ""
+msgstr "Показывать работы, сгенерированные ИИ"
 
 #: vixipy/templates/settings/display.html.j2:26
 msgid "Display works that may contain sensitive content"
-msgstr ""
+msgstr "Показывать работы, которые могут содержать чувствительный контент"
 
 #: vixipy/templates/settings/display.html.j2:30
 msgid "Show explicit content (R-18)"
-msgstr ""
+msgstr "Показывать откровенный контент (R-18)"
 
 #: vixipy/templates/settings/display.html.j2:34
 msgid "Show ero-guro content (R-18G)"
-msgstr ""
+msgstr "Показывать эро-гуро контент (R-18G)"
 
 #: vixipy/templates/settings/display.html.j2:38
 msgid "Hide artwork thumbnails (preview mode)"
-msgstr ""
+msgstr "Скрывать миниатюры работ (режим предпросмотра)"
 
 #: vixipy/templates/settings/display.html.j2:42
 msgid "Blur sensitive works (may cause performance issues!)"
-msgstr ""
+msgstr "Размывать чувствительные работы (может снизить производительность!)"
 
 #: vixipy/templates/settings/display.html.j2:45
 #: vixipy/templates/settings/display.html.j2:61
 msgid "Save preferences"
-msgstr ""
+msgstr "Сохранить настройки"
 
 #: vixipy/templates/settings/display.html.j2:50
 msgid "Seasonal Effects"
-msgstr ""
+msgstr "Сезонные эффекты"
 
 #: vixipy/templates/settings/display.html.j2:55
 #: vixipy/templates/settings/display.html.j2:69
 msgid "Display"
-msgstr ""
+msgstr "Отображение"
 
 #: vixipy/templates/settings/display.html.j2:58
 msgid ""
@@ -1611,196 +1623,197 @@ msgid ""
 "around the illustration. All effects are permanent and are not time "
 "bound."
 msgstr ""
+"Если у иллюстрации есть определённый тег (например, #pixivValentineEffect), "
+"вокруг неё будут показаны соответствующие эффекты. Эффекты отображаются "
+"всегда и не привязаны к дате."
 
 #: vixipy/templates/settings/display.html.j2:66
 msgid "Ad display settings"
-msgstr ""
+msgstr "Настройки показа рекламы"
 
 #: vixipy/templates/settings/index.html.j2:3
 #: vixipy/templates/settings/index.html.j2:5
 #: vixipy/templates/settings/index.html.j2:13
 #: vixipy/templates/users/dashboard.html.j2:170
 msgid "Settings"
-msgstr ""
+msgstr "Настройки"
 
 #: vixipy/templates/settings/index.html.j2:15
 #: vixipy/templates/settings/main.html.j2:3
 #: vixipy/templates/settings/main.html.j2:6
 msgid "Vixipy settings"
-msgstr ""
+msgstr "Настройки Vixipy"
 
 #: vixipy/templates/settings/index.html.j2:18
 #: vixipy/templates/settings/language.html.j2:3
 #: vixipy/templates/settings/language.html.j2:6
 msgid "Language and location"
-msgstr ""
+msgstr "Язык и регион"
 
 #: vixipy/templates/settings/language.html.j2:9
 msgid "Language"
-msgstr ""
+msgstr "Язык"
 
 #: vixipy/templates/settings/language.html.j2:14
 msgid "Use system language"
-msgstr ""
+msgstr "Использовать язык системы"
 
 #: vixipy/templates/settings/language.html.j2:20
 msgid "Help translate Vixipy to your language!"
-msgstr ""
+msgstr "Помогите перевести Vixipy на ваш язык!"
 
 #: vixipy/templates/settings/language.html.j2:22
 msgid "Set language"
-msgstr ""
+msgstr "Выбрать язык"
 
 #: vixipy/templates/settings/language.html.j2:28
 msgid "Location"
-msgstr ""
+msgstr "Регион"
 
 #: vixipy/templates/settings/language.html.j2:36
-#, fuzzy
 msgid "Set location"
-msgstr "О себе"
+msgstr "Выбрать регион"
 
 #: vixipy/templates/settings/main.html.j2:9
 msgid "Image Proxy Server"
-msgstr ""
+msgstr "Прокси-сервер изображений"
 
 #: vixipy/templates/settings/main.html.j2:15
 msgid "Use proxy specified by instance"
-msgstr ""
+msgstr "Использовать прокси, заданный сервером"
 
 #: vixipy/templates/settings/main.html.j2:16
 #: vixipy/templates/settings/main.html.j2:18
 msgid "Use built-in proxy"
-msgstr ""
+msgstr "Использовать встроенный прокси"
 
 #: vixipy/templates/settings/main.html.j2:26
 msgid ""
 "An image proxy allows retrieving images from pixiv without making any "
 "connection to pixiv servers."
 msgstr ""
+"Прокси изображений позволяет получать изображения с pixiv без подключения к "
+"серверам pixiv."
 
 #: vixipy/templates/settings/main.html.j2:28
 msgid "Use selected proxy"
-msgstr ""
+msgstr "Использовать выбранный прокси"
 
 #: vixipy/templates/settings/main.html.j2:34
 msgid "Color Scheme"
-msgstr ""
+msgstr "Цветовая схема"
 
 #: vixipy/templates/settings/main.html.j2:40
 msgid "Default"
-msgstr ""
+msgstr "По умолчанию"
 
 #: vixipy/templates/settings/main.html.j2:47
 msgid "Set color scheme"
-msgstr ""
+msgstr "Применить цветовую схему"
 
 #: vixipy/templates/street/index.html.j2:2
 #: vixipy/templates/users/dashboard.html.j2:56
 msgid "Street"
-msgstr ""
+msgstr "Улица"
 
 #: vixipy/templates/street/index.html.j2:33
 msgid "Load More"
-msgstr ""
+msgstr "Загрузить ещё"
 
 #: vixipy/templates/test/dialog.html.j2:28
 #: vixipy/templates/users/dashboard.html.j2:202
 #: vixipy/templates/users/dashboard.html.j2:212
 msgid "Log out"
-msgstr ""
+msgstr "Выйти"
 
 #: vixipy/templates/test/dialog.html.j2:31
 #: vixipy/templates/users/dashboard.html.j2:215
 msgid "Do you wish to log out?"
-msgstr ""
+msgstr "Вы хотите выйти?"
 
 #: vixipy/templates/ugoira-converter/main.html.j2:2
 #: vixipy/templates/ugoira-converter/main.html.j2:11
 msgid "Ugoira Converter"
-msgstr ""
+msgstr "Конвертер анимированных картинок"
 
 #: vixipy/templates/ugoira-converter/main.html.j2:23
 msgid "GIF (Large File Size)"
-msgstr ""
+msgstr "GIF (большой размер файла)"
 
 #: vixipy/templates/ugoira-converter/main.html.j2:24
 msgid "WebP (Most Efficient)"
-msgstr ""
+msgstr "WebP (самый эффективный)"
 
 #: vixipy/templates/ugoira-converter/main.html.j2:31
 msgid "Convert"
-msgstr ""
+msgstr "Конвертировать"
 
 #: vixipy/templates/ugoira-converter/main.html.j2:35
 msgid "Sorry, the Ugoira Converter requires JavaScript."
 msgstr ""
+"Извините, для работы конвертера анимированных картинок нужен JavaScript."
 
 #: vixipy/templates/users/base.html.j2:15
 #, python-format
 msgid "%(user)s's background"
-msgstr ""
+msgstr "Фон профиля %(user)s"
 
 #: vixipy/templates/users/base.html.j2:16
 #, python-format
 msgid "Click to open %(user)s's banner in a new tab."
-msgstr ""
+msgstr "Нажмите, чтобы открыть баннер %(user)s в новой вкладке."
 
 #: vixipy/templates/users/base.html.j2:17
 #, python-format
 msgid "%(user)s's profile picture"
-msgstr ""
+msgstr "Аватар %(user)s"
 
 #: vixipy/templates/users/base.html.j2:18
 #, python-format
 msgid "Click to open %(user)s's profile picture in a new tab."
-msgstr ""
+msgstr "Нажмите, чтобы открыть аватар %(user)s в новой вкладке."
 
 #: vixipy/templates/users/base.html.j2:39
 msgid "This user is an official publisher verified by pixiv"
-msgstr ""
+msgstr "Этот пользователь — официальный издатель, подтверждённый pixiv"
 
 #: vixipy/templates/users/base.html.j2:39
-#, fuzzy
 msgid "Publisher"
-msgstr "Публичный"
+msgstr "Издатель"
 
 #: vixipy/templates/users/base.html.j2:42
 msgid "This user is an account operated by pixiv"
-msgstr ""
+msgstr "Этим аккаунтом управляет pixiv"
 
 #: vixipy/templates/users/base.html.j2:42
-#, fuzzy
 msgid "Official"
-msgstr "Соц. сети"
+msgstr "Официальный"
 
 #: vixipy/templates/users/base.html.j2:45
 msgid "This user is a pixiv Premium subscriber"
-msgstr ""
+msgstr "У этого пользователя есть подписка pixiv Premium"
 
 #: vixipy/templates/users/base.html.j2:45
 msgid "Premium"
-msgstr ""
+msgstr "Premium"
 
 #: vixipy/templates/users/base.html.j2:57
 msgid "Edit Profile"
-msgstr ""
+msgstr "Редактировать профиль"
 
 #: vixipy/templates/users/base.html.j2:81
-#, fuzzy
 msgid "Profile"
-msgstr "Отредактировать профиль"
+msgstr "Профиль"
 
 #: vixipy/templates/users/base.html.j2:90
 msgid "Description"
-msgstr ""
+msgstr "Описание"
 
 #: vixipy/templates/users/base.html.j2:94
 msgid "This user has no description set"
-msgstr ""
+msgstr "Пользователь не добавил описание"
 
 #: vixipy/templates/users/base.html.j2:97
-#, fuzzy
 msgid "Socials"
 msgstr "Соц. сети"
 
@@ -1810,16 +1823,19 @@ msgid ""
 "resulting in the instance being added to the federation blacklist and "
 "banned on most federated social media."
 msgstr ""
+"Не стоит переходить на Pawoo: там размещается неприемлемый контент, из-за "
+"чего этот сервер внесён в чёрные списки федерации и заблокирован в "
+"большинстве федеративных соцсетей."
 
 #: vixipy/templates/users/base.html.j2:168
 msgid "This user did not specify their socials"
-msgstr ""
+msgstr "Пользователь не указал соц. сети"
 
 #: vixipy/templates/users/base.html.j2:188
 #: vixipy/templates/users/bookmarks.html.j2:9
 #: vixipy/templates/users/dashboard.html.j2:46
 msgid "Bookmarks"
-msgstr ""
+msgstr "Закладки"
 
 #: vixipy/templates/users/bookmarks.html.j2:27
 #: vixipy/templates/users/illust.html.j2:27
@@ -1827,11 +1843,11 @@ msgstr ""
 #: vixipy/templates/users/novels.html.j2:27
 #: vixipy/templates/users/top.html.j2:18
 msgid "No works found."
-msgstr ""
+msgstr "Работы не найдены."
 
 #: vixipy/templates/users/dashboard.html.j2:2
 msgid "Menu"
-msgstr ""
+msgstr "Меню"
 
 #: vixipy/templates/users/dashboard.html.j2:12
 #: vixipy/templates/users/follow/base.html.j2:49
@@ -1843,64 +1859,65 @@ msgid ""
 "<b>You are not logged in.</b> Sign in to your pixiv account to experience"
 " Vixipy in its full potential."
 msgstr ""
+"<b>Вы не вошли в аккаунт.</b> Войдите в аккаунт pixiv, чтобы пользоваться "
+"всеми возможностями Vixipy."
 
 #: vixipy/templates/users/dashboard.html.j2:38
 msgid "Your profile"
-msgstr ""
+msgstr "Ваш профиль"
 
 #: vixipy/templates/users/dashboard.html.j2:180
 msgid "Send Feedback"
-msgstr ""
+msgstr "Отправить отзыв"
 
 #: vixipy/templates/users/dashboard.html.j2:190
 msgid "Source Code"
-msgstr ""
+msgstr "Исходный код"
 
 #: vixipy/templates/users/dashboard.html.j2:219
 msgid "OK"
-msgstr ""
+msgstr "ОК"
 
 #: vixipy/templates/users/follow/followers.html.j2:3
 #, python-format
 msgid "%(user)s's followers"
-msgstr ""
+msgstr "Подписчики %(user)s"
 
 #: vixipy/templates/users/follow/followers.html.j2:8
 #: vixipy/templates/users/follow/following.html.j2:8
 #: vixipy/templates/users/follow/mypixiv.html.j2:8
 #, python-format
 msgid "Users (%(count)d)"
-msgstr ""
+msgstr "Пользователи (%(count)d)"
 
 #: vixipy/templates/users/follow/followers.html.j2:24
 msgid "You don't have any followers."
-msgstr ""
+msgstr "У вас нет подписчиков."
 
 #: vixipy/templates/users/follow/following.html.j2:3
 #, python-format
 msgid "%(user)s's followed users"
-msgstr ""
+msgstr "Подписки %(user)s"
 
 #: vixipy/templates/users/follow/following.html.j2:24
 msgid "You are not following anyone."
-msgstr ""
+msgstr "Вы ни на кого не подписаны."
 
 #: vixipy/templates/users/follow/following.html.j2:26
 #, python-format
 msgid "%(user)s isn't following anyone."
-msgstr ""
+msgstr "%(user)s ни на кого не подписан(а)."
 
 #: vixipy/templates/users/follow/mypixiv.html.j2:3
 #, python-format
 msgid "%(user)s's My pixiv"
-msgstr ""
+msgstr "Мой pixiv пользователя %(user)s"
 
 #: vixipy/templates/users/follow/mypixiv.html.j2:24
 msgid "You don't have any My pixiv."
-msgstr ""
+msgstr "У вас никого нет в «Мой pixiv»."
 
 #: vixipy/templates/users/follow/mypixiv.html.j2:26
 #, python-format
 msgid "%(user)s doesn't have any My pixiv."
-msgstr ""
-
+msgstr "У %(user)s никого нет в «Мой pixiv»."
