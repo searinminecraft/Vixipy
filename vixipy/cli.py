@@ -17,6 +17,7 @@ class _Arguments:
     umask: Optional[int]
     user: Optional[int]
     group: Optional[int]
+    no_browser: Optional[bool]
 
 
 async def __bootstrapper():
@@ -78,6 +79,11 @@ def main():
         help="Group that will own the unix socket",
         type=int,
     )
+    parser.add_argument(
+        "--no-browser",
+        help="Do not spawn a web browser upon launch",
+        action="store_true",
+    )
 
     parser.add_argument("--version", action="store_true", help="Show version")
 
@@ -89,7 +95,10 @@ def main():
         exit()
 
     if len(args.binds) == 0:
-        args.binds = ["[::1]:8000", "127.0.0.1:8000"]
+        args.binds = ["127.0.0.1:8000", "[::1]:8000"]
+
+    app.config["BINDS"] = args.binds
+    app.config["NO_BROWSER"] = args.no_browser
 
     if args.debug:
         app.before_serving(__bootstrapper)

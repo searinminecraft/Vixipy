@@ -9,6 +9,7 @@ from quart import current_app
 from typing import TYPE_CHECKING
 from . import session as pixiv_session_handler
 from .abc.users import UserSelfData
+import webbrowser
 
 if TYPE_CHECKING:
     from quart import Quart
@@ -66,6 +67,13 @@ def init_msg(app: Quart):
     log.info("  * Bypass Cloudflare: %s", app.config["PIXIV_DIRECT_CONNECTION"])
     log.info("  * Rate Limit Enabled: %s", app.config["QUART_RATE_LIMITER_ENABLED"])
     log.info("  * Debug: %s", app.config["DEBUG"])
+
+    if not app.config["NO_BROWSER"]:
+        for x in app.config["BINDS"]:
+            if "unix:" in x or "fd:" in x:
+                continue
+            webbrowser.open("http://" + x)
+            break
 
 
 async def init_clientsession(app: Quart):
