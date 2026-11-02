@@ -8,8 +8,8 @@ msgstr ""
 "Project-Id-Version: PROJECT VERSION\n"
 "Report-Msgid-Bugs-To: EMAIL@ADDRESS\n"
 "POT-Creation-Date: 2026-09-04 14:17+0800\n"
-"PO-Revision-Date: 2026-09-06 08:25+0000\n"
-"Last-Translator: SomeTr <sometr@noreply.codeberg.org>\n"
+"PO-Revision-Date: 2026-11-02 12:27+0000\n"
+"Last-Translator: Atalanttore <atalanttore@noreply.codeberg.org>\n"
 "Language: de\n"
 "Language-Team: German <https://translate.codeberg.org/projects/vixipy/user-"
 "interface/de/>\n"
@@ -18,7 +18,7 @@ msgstr ""
 "Content-Type: text/plain; charset=utf-8\n"
 "Content-Transfer-Encoding: 8bit\n"
 "Generated-By: Babel 2.17.0\n"
-"X-Generator: Weblate 2026.8.1\n"
+"X-Generator: Weblate 2026.10.1\n"
 
 #: vixipy/session.py:77
 msgid "Session not valid. Please sign in."
@@ -61,7 +61,7 @@ msgstr "Anmeldung erforderlich"
 #: vixipy/templates/artworks.html.j2:155
 #, python-format
 msgid "Sensitivity Level: %(sl)d"
-msgstr ""
+msgstr "Empfindlichkeitsstufe: %(sl)d"
 
 #: vixipy/templates/artworks.html.j2:161
 #: vixipy/templates/rankings/calendar.html.j2:26
