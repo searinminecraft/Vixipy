@@ -29,6 +29,19 @@
 
             .work-main {
 
+                >.ugoira-container {
+                    padding: 1rem;
+                    padding-bottom: 0;
+
+                    video {
+                        width: 100%;
+                        display: block;
+                        border-radius: 8px;
+                        background-color: var(--md-sys-color-surface-container-lowest);
+                        min-height: 70vh;
+                    }
+                }
+
                 >.pages-root>.page-control-view-all {
                     padding: 1em 0;
                     width: 100%;
@@ -171,7 +184,7 @@
                 position: sticky;
                 bottom: 0;
                 width: 100%;
-                padding: 1rem .6rem;
+                padding: 1rem;
                 display: flex;
                 justify-content: flex-end;
 
@@ -181,11 +194,44 @@
                     align-items: center;
                     background-color: var(--md-sys-color-surface-container);
                     border-radius: 64px;
-                    padding: .6rem 1rem;
+
+                    a.ugoira-convert-button {
+                        display: flex;
+                        align-items: center;
+                        gap: .5rem;
+                        color: var(--md-sys-color-on-primary);
+                        background-color: var(--md-sys-color-primary);
+                        padding: .6rem 1rem;
+                        border-radius: 64px;
+                        font-optical-sizing: none;
+                        font-size: 14px;
+
+                        svg {
+                            fill: currentColor
+                        }
+                    }
+
+                    .auth-only-wrapper {
+                        display: flex;
+                        align-items: center;
+                        gap: .85rem;
+                    }
+
+                    &:has(a.ugoira-convert-button) form:first-child button {
+                        padding-left: 0;
+                    }
 
                     form {
                         display: flex;
                         align-items: center;
+
+                        &:first-child button {
+                            padding-left: 1rem;
+                        }
+
+                        &:last-child button {
+                            padding-right: 1rem;
+                        }
                     }
 
 
@@ -198,14 +244,14 @@
                         border: unset;
                         background: unset;
                         color: var(--md-sys-color-on-surface);
-                        padding: unset;
+                        padding: .6rem 0;
                     }
 
                     .like-indicator {
                         display: flex;
                         align-items: center;
                         gap: .5rem;
-                        
+
                         &.active {
                             color: var(--md-sys-color-primary)
                         }

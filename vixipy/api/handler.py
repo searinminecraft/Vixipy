@@ -107,7 +107,9 @@ async def pixiv_request(
             _params += f"&{v[0]}={v[1]}"
 
     if g.authorized:
-        hashed_value = hashlib.md5(bytes(g.token + endpoint + _params, "utf-8")).hexdigest()
+        hashed_value = hashlib.md5(
+            bytes(g.token + endpoint + _params, "utf-8")
+        ).hexdigest()
     else:
         hashed_value = hashlib.md5(bytes(endpoint + _params, "utf-8")).hexdigest()
 
@@ -198,9 +200,24 @@ async def pixiv_request(
     if req_time >= 500:
         log.warning("[%s] Connection took %dms", endpoint, req_time)
 
+    if r.status == 503:
+        res = await r.text()
+        fg = None
+        async with await current_app.open_resource("maintenance_fingerprint.txt") as f:
+            fg = await f.read()
+
+        fg = fg.decode("utf-8")
+
+        if fg in res:
+            raise PixivError("pixiv is under maintenance", 503, endpoint)
+
     if r.status == 403:
         res = await r.text()
-        if 'block_waf:{title:"Access blocked",description:"You can\'t access {{service}} from your current environment."}' in res or "cf-mitigated" in r.headers.keys():
+        if (
+            'block_waf:{title:"Access blocked",description:"You can\'t access {{service}} from your current environment."}'
+            in res
+            or "cf-mitigated" in r.headers.keys()
+        ):
             raise CloudflareError("Request was blocked by Cloudflare")
 
     try:

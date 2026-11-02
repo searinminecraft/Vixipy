@@ -71,12 +71,29 @@
             }
         }
 
-        .blocker-overlay {
+        .overlay {
             position: absolute;
             top: 0;
             width: var(--work-size);
             height: var(--work-size);
             pointer-events: none;
+
+            .ugoira-overlay {
+                width: 100%;
+                height: 100%;
+                display: flex;
+                align-items: center;
+                justify-content: center;
+
+                svg {
+                    width: 64px;
+                    height: 64px;
+                    
+                    .background {
+                        fill: rgba(0,0,0,.6)
+                    }
+                }
+            }
 
             .blur {
                 width: 100%;
