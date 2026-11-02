@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import logging
 import random
+import asyncio
 from asyncio import gather
 from aiohttp import DummyCookieJar, ClientSession, TCPConnector
 from aiohttp_socks import ProxyConnector
@@ -67,13 +68,6 @@ def init_msg(app: Quart):
     log.info("  * Bypass Cloudflare: %s", app.config["PIXIV_DIRECT_CONNECTION"])
     log.info("  * Rate Limit Enabled: %s", app.config["QUART_RATE_LIMITER_ENABLED"])
     log.info("  * Debug: %s", app.config["DEBUG"])
-
-    if not app.config["NO_BROWSER"]:
-        for x in app.config["BINDS"]:
-            if "unix:" in x or "fd:" in x:
-                continue
-            webbrowser.open("http://" + x)
-            break
 
 
 async def init_clientsession(app: Quart):
@@ -234,8 +228,23 @@ async def credential_init(app: Quart):
             )
 
 
+async def _open_browser(u: str):
+    await asyncio.get_running_loop().run_in_executor(
+        None,
+        webbrowser.open,
+        "http://" + u,
+    )
+
+
 async def bootstrap(app: Quart):
     init_logger(app)
     await init_clientsession(app)
     await credential_init(app)
     init_msg(app)
+
+    if not app.config["DEBUG"] and not app.config["NO_BROWSER"]:
+        for x in app.config["BINDS"]:
+            if x.startswith("fd:") or x.startswith("unix:"):
+                continue
+            asyncio.create_task(_open_browser(x))
+            break

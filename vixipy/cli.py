@@ -38,6 +38,7 @@ async def async_main(
     await bootstrap(app)
     await serve(app, config)
 
+
 def main():
     parser = argparse.ArgumentParser(
         description="Yet another feature rich pixiv frontend"
@@ -102,6 +103,7 @@ def main():
 
     if args.debug:
         app.before_serving(__bootstrapper)
+        app.config["NO_BROWSER"] = True  # do not interfere when code is reloaded
         app.run(debug=True, host="[::]")
     else:
         asyncio.run(async_main(args.binds, args.user, args.group, args.umask))
