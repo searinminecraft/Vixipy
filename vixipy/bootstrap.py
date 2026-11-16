@@ -10,6 +10,9 @@ from quart import current_app
 from typing import TYPE_CHECKING
 from . import session as pixiv_session_handler
 from .abc.users import UserSelfData
+import os
+import sys
+import subprocess
 import webbrowser
 
 if TYPE_CHECKING:
@@ -229,6 +232,7 @@ async def credential_init(app: Quart):
 
 
 async def _open_browser(u: str):
+
     await asyncio.get_running_loop().run_in_executor(
         None,
         webbrowser.open,
@@ -246,5 +250,11 @@ async def bootstrap(app: Quart):
         for x in app.config["BINDS"]:
             if x.startswith("fd:") or x.startswith("unix:"):
                 continue
-            asyncio.create_task(_open_browser(x))
+
+            if "TERMUX_VERSION" in os.environ:
+                await asyncio.create_subprocess_exec(
+                    "termux-open-url", "http://" + x, stdout=subprocess.DEVNULL
+                )
+            else:
+                asyncio.create_task(_open_browser(x))
             break
