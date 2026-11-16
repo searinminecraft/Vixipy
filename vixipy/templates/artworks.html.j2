@@ -12,7 +12,7 @@
 {{work.description_stripped[:64]}}{% if work.description_stripped|length > 64%}...{% endif %}
 " />
 
-<meta property="og:image" content="{{work.image_urls.regular}}" />
+<meta property="og:image" content="{{pages[0].reg}}" />
 <meta property="twitter:card" content="summary_large_image" />
 
 {% if work.has_tag_any(['transgender', 'トランスジェンダー']) %}
