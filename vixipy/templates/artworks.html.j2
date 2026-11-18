@@ -12,8 +12,10 @@
 {{work.description_stripped[:64]}}{% if work.description_stripped|length > 64%}...{% endif %}
 " />
 
+{% if not g.hx_request %}
 <meta property="og:image" content="{{pages[0].reg}}" />
 <meta property="twitter:card" content="summary_large_image" />
+{% endif %}
 
 {% if work.has_tag_any(['transgender', 'トランスジェンダー']) %}
 <script src="/static/js/trans-rights.js" defer></script>
