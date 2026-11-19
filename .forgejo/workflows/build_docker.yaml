@@ -6,6 +6,7 @@ on:
     paths:
       - "vixipy/**"
       - "requirements.txt"
+      - ".forgejo/workflows/build-docker.yaml"
   push:
     tags:
       - "v*"
