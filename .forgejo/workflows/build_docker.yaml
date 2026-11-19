@@ -23,7 +23,7 @@ jobs:
       - name: Setup Pre-requisites
         run: |
           apt-get update
-          apt-get install -y buildah podman qemu-user-static
+          apt-get install -y buildah podman
           echo root:1:65536 | tee /etc/subuid > /etc/subgid
           printf '[storage]\ndriver="vfs"\nrunroot="/run/containers/storage"\ngraphroot="/var/lib/containers/storage"\n' >/etc/containers/storage.conf
 
