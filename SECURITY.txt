@@ -1,0 +1,19 @@
+-----BEGIN PGP SIGNED MESSAGE-----
+Hash: SHA512
+
+# Reporting vulnerabilities
+To report a vulnerability, send them to kitakita // disroot.org encrypted using the PGP key in [my profile repository](https://codeberg.org/kita/.profile/raw/branch/main/pubkey.asc).
+
+Please note that we will not accept any of the following:
+* Reports that are actually not vulnerabilities
+* Findings found by AI without review
+* Low-effort reports
+* Excessive reports using AI
+-----BEGIN PGP SIGNATURE-----
+
+iJEEARYKADkWIQQ+hqUjD75bygYoShDlsOAaZGK6TAUCaw4zUhsUgAAAAAAEAA5t
+YW51MiwyLjUrMS4xMiwzLDIACgkQ5bDgGmRiukyBnwD/UH0rMXAFpZu62/oQN1Da
+jxk7A4KpJMcwp+xab/ilcWUBALghKx091fpzoej+KVZdULg2BYiKifWx455Wiq6u
+tR8J
+=094B
+-----END PGP SIGNATURE-----
